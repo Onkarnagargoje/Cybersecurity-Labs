@@ -1,0 +1,13 @@
+# Python generated files and local lab data
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.coverage
+.pytest_cache/
+.env
+.env.*
+!.env.example
+local-data/
+*.pcap
+*.pcapng
