@@ -1,0 +1,5 @@
+incident,priority,created,status
+INC-001,critical,2027-01-01T11:30:00Z,open
+INC-002,high,2027-01-01T11:40:00Z,open
+INC-003,medium,2027-01-01T06:00:00Z,in_progress
+INC-004,critical,2027-01-01T10:00:00Z,resolved
