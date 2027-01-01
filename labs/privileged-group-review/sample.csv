@@ -1,0 +1,5 @@
+time,actor,member,group,action,ticket
+2027-01-01T08:00:00Z,admin01,operator,Help Desk,ADD,CHG-001
+2027-01-01T08:03:00Z,admin02,junior,Domain Admins,ADD,CHG-002
+2027-01-01T08:05:00Z,admin01,former,Local Administrators,REMOVE,CHG-003
+2027-01-01T08:08:00Z,admin03,user01,Security Admins,ADD,
