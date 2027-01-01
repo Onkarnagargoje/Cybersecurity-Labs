@@ -1,0 +1,5 @@
+time,host
+2027-01-01T11:30:00Z,workstation-a
+2027-01-01T11:58:00Z,workstation-b
+2027-01-01T11:57:00Z,server-c
+2027-01-01T11:59:00Z,workstation-b
