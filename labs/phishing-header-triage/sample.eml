@@ -1,0 +1,9 @@
+From: Example Billing <billing@vendor.example>
+Reply-To: Help Desk <help@unrelated.example>
+Return-Path: <bounce@vendor.example>
+To: Analyst <analyst@example.test>
+Subject: Simulated invoice
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+This is an entirely synthetic phishing triage exercise. Do not treat it as a real invoice.
