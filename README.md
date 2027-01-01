@@ -12,6 +12,17 @@ All exercises use synthetic or authorized data. Lab materials are AI-assisted an
 | [Phishing Header Triage](./labs/phishing-header-triage/) | Identify basic sender header mismatches from synthetic email | Python, 5 passing unit tests |
 | [File Integrity Monitor](./labs/file-integrity-monitor/) | Compare SHA-256 snapshots for added, removed and changed files | Python, 4 passing unit tests |
 | [Firewall Deny Triage](./labs/firewall-deny-triage/) | Detect bursts of denied connections to distinct ports | Python, synthetic CSV, 6 passing unit tests |
+| [HTTP Error Burst Triage](./labs/http-error-burst/) | Find clients producing repeated HTTP 404 or 403 responses in a bounded window | Python, 4 passing unit tests |
+| [Account Lockout Pattern Review](./labs/account-lockout-review/) | Identify accounts with recurrent lockout events and count source diversity | Python, 4 passing unit tests |
+| [Privileged Group Change Review](./labs/privileged-group-review/) | Surface additions to high-impact groups for analyst verification | Python, 4 passing unit tests |
+| [Endpoint Heartbeat Gap](./labs/endpoint-heartbeat-gap/) | Find synthetic monitored hosts whose most recent heartbeat is stale relative to a fixed timestamp | Python, 4 passing unit tests |
+| [Offline IOC Exact Match](./labs/ioc-exact-match/) | Compare synthetic event values against a local set of illustrative indicators | Python, 4 passing unit tests |
+| [Security Log Severity Summary](./labs/log-severity-summary/) | Summarize alert severity by source and track unrecognized categories | Python, 4 passing unit tests |
+| [Incident Queue SLA Review](./labs/incident-sla-review/) | Flag open incidents past a synthetic priority-based response deadline | Python, 4 passing unit tests |
+
+## Run all labs
+
+From the repository root, run `python run_all_tests.py` using Python 3.9+ to execute each lab suite independently. Use the [SOC triage worksheet](./docs/analyst-triage-template.md) to record findings.
 
 ## Approach
 
