@@ -20,6 +20,10 @@ All exercises use synthetic or authorized data. Lab materials are AI-assisted an
 | [Security Log Severity Summary](./labs/log-severity-summary/) | Summarize alert severity by source and track unrecognized categories | Python, 4 passing unit tests |
 | [Incident Queue SLA Review](./labs/incident-sla-review/) | Flag open incidents past a synthetic priority-based response deadline | Python, 4 passing unit tests |
 
+| [Authentication Failure-to-Success Correlation](./labs/auth-failure-success/test_auth_sequence.py) | Correlate repeated failed logins followed by successful authentication | Python, 6 passing unit tests |
+| [Certificate Expiry Review](./labs/certificate-expiry/test_expiry.py) | Prioritize expiry risk in a synthetic service inventory | Python, 5 passing unit tests |
+| [Alert Deduplication](./labs/alert-deduplication/test_deduplication.py) | Group repeat alerts with an anchored window while retaining evidence IDs | Python, 5 passing unit tests |
+
 ## Run all labs
 
 From the repository root, run `python run_all_tests.py` using Python 3.9+ to execute each lab suite independently. Use the [SOC triage worksheet](./docs/analyst-triage-template.md) to record findings.
