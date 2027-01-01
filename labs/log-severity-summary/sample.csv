@@ -1,0 +1,7 @@
+source,severity,event_id
+endpoint,high,evt-001
+firewall,low,evt-002
+endpoint,medium,evt-003
+siem,critical,evt-004
+firewall,Info,evt-005
+legacy,unmapped,evt-006
