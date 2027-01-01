@@ -1,0 +1,7 @@
+record_type,kind,value,label
+indicator,domain,training-block.example,synthetic indicator
+indicator,ip,198.51.100.27,synthetic IP
+event,domain,TRAINING-BLOCK.EXAMPLE.,dns-event-01
+event,domain,ordinary.example,dns-event-02
+event,ip,198.51.100.27,firewall-event-01
+event,ip,192.0.2.20,firewall-event-02
