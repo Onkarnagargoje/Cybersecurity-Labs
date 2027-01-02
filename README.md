@@ -35,6 +35,29 @@ All exercises use synthetic or authorized data. Lab materials are AI-assisted an
 
 From the repository root, run `python run_all_tests.py` using Python 3.9+ to execute each lab suite independently. Use the [SOC triage worksheet](./docs/analyst-triage-template.md) to record findings.
 
+## Suggested SOC L1 practice path
+
+Start with a synthetic case, reproduce the relevant test, and record your own observations before escalating.
+
+| Phase | Labs to practice | Evidence to record |
+| --- | --- | --- |
+| 1. Monitoring | Log severity, DNS, firewall, ingestion latency | Source, time range, event volume, collection limitations |
+| 2. Authentication triage | Lockouts, failure-to-success, privileged group changes | Account, observed sequence, scope and benign explanations |
+| 3. Investigation | Phishing headers, IOC matching, file integrity | Indicator provenance, original evidence reference, confidence |
+| 4. Incident operations | Alert deduplication, SLA review, handoff, evidence chain | Case owner, impact, next action, evidence integrity checks |
+| 5. Security posture | Patch SLA, certificates, service inventory, backups, asset ownership | Inventory freshness, owner, remediation priority |
+| 6. Detection improvement | Alert quality metrics | Reviewed sample size, pending cases, precision and limitations |
+
+### Reproduce an individual lab
+
+```bash
+git clone https://github.com/Onkarnagargoje/Cybersecurity-Labs.git
+cd Cybersecurity-Labs/labs/auth-failure-success
+python -m unittest discover -v
+```
+
+For each exercise, change one synthetic input, predict the result, run the tests, and write down whether the result matched your prediction. These exercises support learning; they are not evidence of real-world incident response experience or a production security assessment.
+
 ## Approach
 
 Each lab includes a learning objective, a reproducible exercise, documented detection logic, test cases where applicable, triage steps and limitations. No real targets are scanned and no production systems are modified.
