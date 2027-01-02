@@ -30,6 +30,9 @@ All exercises use synthetic or authorized data. Lab materials are AI-assisted an
 | [Asset ownership coverage](./labs/asset-ownership/test_ownership.py) | Find missing, unknown or inactive owners in synthetic asset records | Python, 4 passing unit tests |
 | [Alert triage quality metrics](./labs/alert-quality-metrics/test_alert_quality.py) | Calculate detection precision and review backlog by rule on labeled synthetic cases | Python, 4 passing unit tests |
 | [Evidence chain consistency](./labs/evidence-chain-review/test_evidence_chain.py) | Validate synthetic evidence transfer records for continuity and integrity metadata | Python, 4 passing unit tests |
+| [MFA policy coverage](./labs/mfa-coverage/test_mfa_coverage.py) | Review active accounts for missing required MFA enrollment | Python, 5 passing unit tests |
+| [Security event field validation](./labs/log-field-validation/test_log_fields.py) | Identify malformed security event records before ingestion | Python, 4 passing unit tests |
+| [Dormant account review](./labs/stale-account-review/test_stale_accounts.py) | Flag active synthetic identities with stale or missing sign-in history | Python, 4 passing unit tests |
 
 ## Run all labs
 
