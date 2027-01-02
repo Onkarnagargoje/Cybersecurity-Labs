@@ -19,10 +19,17 @@ All exercises use synthetic or authorized data. Lab materials are AI-assisted an
 | [Offline IOC Exact Match](./labs/ioc-exact-match/) | Compare synthetic event values against a local set of illustrative indicators | Python, 4 passing unit tests |
 | [Security Log Severity Summary](./labs/log-severity-summary/) | Summarize alert severity by source and track unrecognized categories | Python, 4 passing unit tests |
 | [Incident Queue SLA Review](./labs/incident-sla-review/) | Flag open incidents past a synthetic priority-based response deadline | Python, 4 passing unit tests |
-
 | [Authentication Failure-to-Success Correlation](./labs/auth-failure-success/test_auth_sequence.py) | Correlate repeated failed logins followed by successful authentication | Python, 6 passing unit tests |
 | [Certificate Expiry Review](./labs/certificate-expiry/test_expiry.py) | Prioritize expiry risk in a synthetic service inventory | Python, 5 passing unit tests |
 | [Alert Deduplication](./labs/alert-deduplication/test_deduplication.py) | Group repeat alerts with an anchored window while retaining evidence IDs | Python, 5 passing unit tests |
+| [Patch SLA review](./labs/patch-overdue/test_patch_overdue.py) | Identify overdue security patches from an offline inventory | Python, 4 passing unit tests |
+| [Log ingestion latency review](./labs/ingestion-latency/test_ingestion_latency.py) | Detect delayed or clock-skewed events from synthetic timestamps | Python, 4 passing unit tests |
+| [Incident handoff validation](./labs/incident-handoff/test_handoff.py) | Check that synthetic shift handoffs include actionable evidence and owners | Python, 4 passing unit tests |
+| [Service inventory policy review](./labs/service-policy-review/test_service_policy.py) | Compare declared host services against an approved protocol/port baseline | Python, 4 passing unit tests |
+| [Backup recovery readiness review](./labs/backup-recovery-readiness/test_backup_readiness.py) | Check synthetic backup inventory against age and restore-test requirements | Python, 4 passing unit tests |
+| [Asset ownership coverage](./labs/asset-ownership/test_ownership.py) | Find missing, unknown or inactive owners in synthetic asset records | Python, 4 passing unit tests |
+| [Alert triage quality metrics](./labs/alert-quality-metrics/test_alert_quality.py) | Calculate detection precision and review backlog by rule on labeled synthetic cases | Python, 4 passing unit tests |
+| [Evidence chain consistency](./labs/evidence-chain-review/test_evidence_chain.py) | Validate synthetic evidence transfer records for continuity and integrity metadata | Python, 4 passing unit tests |
 
 ## Run all labs
 
